@@ -82,9 +82,6 @@ mkdir -p $P1MOUNT_DIR
 # Monta imagem (p1)
 mount -t vfat $NBDDIRP1 $P1MOUNT_DIR
 
-# Limpeza de sources
-rm -rf $P2MOUNT_DIR/sources/*
-
 # Processo de remontagem
 sleep 2
 

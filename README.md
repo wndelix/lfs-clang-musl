@@ -25,7 +25,7 @@
   - ok.
 
 # Avisos
-- Você é livre para fazer sua própria versão do guia, pois desde o começo desse projeto minha ideia era documentar meus passos na criação de um linux com clang e musl, ao invés de gcc e glibc.
+- Você é livre para fazer sua própria versão do guia, pois desde o começo desse projeto minha ideia era apenas documentar meus passos na criação de um linux com clang e musl, ao invés de gcc e glibc.
 - Esse repositório não está morto. Estou muito ocupado com escola, mas aos poucos irei trabalhar no projeto.
 
 

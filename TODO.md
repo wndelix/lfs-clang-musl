@@ -3,5 +3,5 @@
 - Adicionar mais definições
 - Melhorar tipografia
 - Adicionar esquemas explicativos
-- Embelezar esse readme
+- Embelezar o guia
 - Otimizar o guia

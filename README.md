@@ -13,6 +13,8 @@ No final do ano passado, em Setembro de 2025, eu descobri o livro `Linux From Sc
 
 - [Chimera Linux](https://chimera-linux.org)
 
+Para começar a ler este guia, clique no botão `Comece Aqui` e tenha uma ótima construção.
+
 <p align="center">
   <a href="capítulos/índice.md">→Comece Aqui←</a>
 </p>

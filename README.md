@@ -4,6 +4,7 @@ No final do ano passado, em Setembro de 2025, eu descobri o livro `Linux From Sc
 
 ### Avisos
 - Você é livre para fazer sua própria versão desse guia, pois desde o começo desse projeto minha ideia era apenas documentar meus passos na criação de um linux com clang e musl, ao invés de gcc e glibc.
+- O guia ainda em construção.
 
 ### Créditos
 - [Linux From Scratch](https://www.linuxfromscratch.org)

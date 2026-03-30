@@ -22,6 +22,7 @@ Existem várias partições que não são exigidas, porém deveriam ser consider
 
 - /usr – Nesse sistema, /bin, /lib e /sbin são links simbólicos para seus homólogos em /usr. Assim /usr contém todos os binários necessários para o sistema executar. 
 
-| [← Voltar](cap1-1.md) | | [Próximo →](cap1-3.md) |
-|---|---|---|
-```
+<div style="display: flex; justify-content: space-between;">
+  <a href="cap1-1.md">← Voltar</a>
+  <a href="cap1-3.md">Próximo →</a>
+</div>

@@ -4,7 +4,7 @@
 
 # • Bash 5.3
 
-Bourne-Again SHell.
+Shell de linha de comando Bourne-Again SHell. Oferece linguagem de script completa com histórico interativo, aliases, arrays e expressões aritméticas. Shell padrão em sistemas Linux modernos.
 
 A compilação cruzada do script de configuração não determina os valores corretos para o seguinte. Defina os valores manualmente:
 

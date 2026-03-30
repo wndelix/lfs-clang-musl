@@ -4,7 +4,7 @@
 
 # • M4 1.4.21
 
-M4 é um processador de macro.
+Processador de macros de propósito geral. Expande macros por substituição textual parametrizada. Amplamente usado internamente por Autotools para gerar scripts de configuração.
 
 Prepare para compilação:
 

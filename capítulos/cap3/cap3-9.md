@@ -4,7 +4,7 @@
 
 # • File 5.46
 
-Utilitário para determinar o tipo de um dado arquivo ou arquivos.
+Examina arquivos consultando base de dados de "magic numbers" para determinar tipo real. Identifica executáveis, imagens, arquivos comprimidos e textos independente da extensão do nome.
 
 O comando file no anfitrião precisa ser da mesma versão que estamos construindo com a finalidade de criar o arquivo de assinatura. Execute os seguintes comandos para produzir uma cópia temporária do comando file:
 

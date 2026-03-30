@@ -2,9 +2,11 @@
   <a href="../índice.md">← Voltar ao Índice</a>
 </p>
 
+Nesta fase, construiremos os runtimes mínimos do ecossistema do Clang, necessários para suportar programas em C++ e permitir a construção de uma toolchain mais completa e independente do sistema anfitrião. Os componentes instalados aqui formam a base do suporte a C++ no ambiente e substituem dependências típicas do GCC, como libstdc++ e libgcc.
+
 # • Runtimes do Clang 21.1.8
 
-Nesta fase, construiremos os runtimes mínimos do ecossistema do Clang, necessários para suportar programas em C++ e permitir a construção de uma toolchain mais completa e independente do sistema anfitrião. Os componentes instalados aqui formam a base do suporte a C++ no ambiente e substituem dependências típicas do GCC, como libstdc++ e libgcc.
+Bibliotecas mínimas de suporte a C++ do ecossistema LLVM: libunwind (tratamento de exceções e stack unwinding), libcxxabi (suporte ABI para C++) e libcxx (implementação da stdlib C++). Substituem dependências típicas do GCC.
 
 Configure a compilação:
 

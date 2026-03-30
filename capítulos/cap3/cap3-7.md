@@ -4,7 +4,7 @@
 
 # • Coreutils 9.10
 
-Utilitários básicos necessitados por cada sistema operacional.
+Conjunto de utilitários fundamentais para operação de sistemas Unix-like. Inclui ferramentas para manipulação de arquivos (cp, mv, rm), exibição (cat, less), processamento de texto (cut, sort) e controle (chmod, chown).
 
 Prepare para compilação:
 

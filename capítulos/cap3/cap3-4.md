@@ -4,7 +4,7 @@
 
 # • Ncurses 6.6
 
-O pacote Ncurses contém bibliotecas para manuseio independente de terminal das telas de caracteres.
+Biblioteca para construir interfaces de texto portáveis em modo caractere. Abstrai diferenças entre terminais, fornecendo controle de cores, posicionamento de cursor e gerenciamento de janelas.
 
 Primeiro, execute os seguintes comandos para construir o programa tic no anfitrião de construção. Nós o instalamos em $ROOTFS/tools de forma que ele seja encontrado no PATH quando necessário:
 

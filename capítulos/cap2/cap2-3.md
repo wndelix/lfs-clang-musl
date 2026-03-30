@@ -4,7 +4,7 @@
 
 # • Cabeçalhos do Musl 1.2.6
 
-São arquivos fornecidos pela própria biblioteca musl, que permitem aos programas C acessar as funções da libc.
+Arquivos de interface que permitem programas C acessar funções da libc. Necessários como requisito mínimo para compilar compiler-rt e posterior compilação completa do musl.
 
 Para posteriormente compilar compiler-rt, devemos instalar os cabeçalhos do musl para atender seus requirementos mínimos: 
 

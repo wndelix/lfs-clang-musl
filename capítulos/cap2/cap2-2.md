@@ -11,7 +11,7 @@ Outros componentes e runtimes não serão incluídos neste momento, para evitar 
 
 # • LLVM 21.1.8 (Fase 1)
 
-LLVM é uma coleção de tecnologias modulares e reutilizáveis de compiladores e cadeias de ferramentas.
+Coleção modular de tecnologias de compiladores e ferramentas. Constrói componentes essenciais iniciais: clang (compilador C/C++) e lld (linker). Será base temporária para compilar bibliotecas fundamentais.
 
 Aplique as correções necessárias usando esse loop que aplica todas elas automaticamente:
 

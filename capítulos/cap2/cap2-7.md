@@ -4,6 +4,8 @@
 
 # • libatomic-chimera 0.90.0
 
+Biblioteca de operações atômicas (thread-safe) para acesso concorrente a memória. Fornece primitivas necessárias para programas multi-thread compilados com Clang.
+
 Compile e instale:
 
 ```bash

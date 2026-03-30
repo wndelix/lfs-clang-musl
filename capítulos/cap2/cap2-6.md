@@ -4,6 +4,8 @@
 
 # • Musl 1.2.6
 
+Implementação leve e rápida de libc (biblioteca C padrão). Fornece funções essenciais do sistema (malloc, printf, open, read, write). Substitui glibc nesta toolchain.
+
 Configure a compilação:
 
 ```bash

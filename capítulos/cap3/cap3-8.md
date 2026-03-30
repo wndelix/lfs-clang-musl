@@ -4,7 +4,7 @@
 
 # • Diffutils 3.12
 
-Aplicativos que mostram as diferenças entre arquivos ou diretórios.
+Utilitários para comparação de arquivos e diretórios. Identifica e exibe diferenças em vários formatos, gerando listas de mudanças aplicáveis entre versões de arquivo.
 
 Prepare para compilação:
 

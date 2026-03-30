@@ -4,7 +4,7 @@
 
 # • Cabeçalhos do Kernel Linux 6.19.9
 
-Os Cabeçalhos do Kernel Linux expõem a API do kernel para uso pelo Musl.
+Expõem a API do kernel para uso pela libc. Interfaces necessárias para que musl acesse funcionalidades do sistema operacional.
 
 Certifique-se de que não existem arquivos obsoletos embutidos no pacote: 
 

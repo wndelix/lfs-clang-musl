@@ -4,7 +4,7 @@
 
 # • compiler-rt 21.1.8
 
-Biblioteca de tempo de execução (runtime) desenvolvida como parte do projeto LLVM. O compiler-rt fornece implementações altamente otimizadas de funções de baixo nível essenciais para a infraestrutura do compilador, especialmente para o Clang.
+Biblioteca de runtime do LLVM com implementações otimizadas de funções de baixo nível essenciais para infraestrutura do compilador Clang. Fornece builtins (operações intrínsecas) e objetos CRT (crtbegin.o, crtend.o).
 
 Para preservar a integridade da árvore de diretórios que estamos usando para compilar o clang e seus runtimes, faça uma cópia da pasta compiler-rt pois vamos modificar-la para esquivar da dependência circular entre compiler-rt e libcxxabi e libcxx:
 

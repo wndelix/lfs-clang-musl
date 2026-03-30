@@ -4,7 +4,7 @@
 
 # • Bison 3.8.2
 
-O pacote Bison contém um gerador de analisador.
+Gerador de analisadores sintáticos (parsers) compatível com yacc. Processa gramáticas e gera código C para análise sintática, fundamental para compiladores e interpretadores.
 
 Prepare-o para compilação:
 

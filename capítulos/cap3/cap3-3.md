@@ -4,7 +4,7 @@
 
 # • Flex 2.6.4
 
-Utilitário para gerar aplicativos que reconhecem padrões em texto.
+Gerador de analisadores léxicos (scanners) para tokenização de texto. Complementa Bison ao processar fluxos de caracteres e produzir tokens a partir de expressões regulares.
 
 Faça umas correções usando o comando a seguir para não termos problemas de compilação:
 

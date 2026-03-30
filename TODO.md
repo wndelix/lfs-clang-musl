@@ -1,7 +1,0 @@
-- Finalizar o guia
-- Melhorar gramática
-- Adicionar mais definições
-- Melhorar tipografia
-- Adicionar esquemas explicativos
-- Embelezar o guia
-- Otimizar o guia

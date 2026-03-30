@@ -1,39 +1,17 @@
-# Capítulos [WIP]
+### Introdução
 
-- [Capítulo 1 - Preparando o Ambiente](capítulos/cap1.md)
-- [Capítulo 2 - Compilando um Conjunto de Ferramentas Para Compilação Cruzada](capítulos/cap2.md)
-- [WIP][Capítulo 3 - Compilando Ferramentas Temporárias de Forma Cruzada](capítulos/cap3.md)
+No final do ano passado, em Setembro de 2025, eu descobri o livro `Linux From Scratch` e, após três meses, no final de Dezembro, consegui dar boot no meu primeiro sistema `LFS`, uma versão *SysV* que apelidei de `Bitto Linux` por ser leve o suficiente para ser instalado em pendrive de oito *gigabytes*. Após ter ficado insastifeito com o gerenciador de pacotes que usei no `Bitto Linux`, decidi refazer o livro `LFS`. Mas parei e pensei "Por que não fazer diferente dessa vez?", eu já tinha conhecimento de sistemas "caseiros" construídos com a ideologia do `LFS`, através dos subreddit [r/LFS](https://www.reddit.com/r/LFS/) e [r/linuxfromscratch](https://www.reddit.com/r/linuxfromscratch/). Então, decidi fazer um sistema baseado com `clang` e `musl`, e enquanto eu construou o sistema, decidi documentar os meus passos, inicialmente somente para mim, mas após ver que não existem um número relevante de guias atualizados, decidi publicar esse guia no github para quem tem interesse.
 
-# Créditos [WIP]
-- Linux From Scratch
-  - https://www.linuxfromscratch.org
+### Avisos
+- Você é livre para fazer sua própria versão desse guia, pois desde o começo desse projeto minha ideia era apenas documentar meus passos na criação de um linux com clang e musl, ao invés de gcc e glibc.
 
-- Clang Musl Linux From Scratch
-  - https://github.com/dslm4515/CMLFS
-  - https://github.com/Xiaoyue2532/CMLFS-Legacy
+### Créditos
+- [Linux From Scratch](https://www.linuxfromscratch.org)
 
-- Chimera Linux
-  - https://chimera-linux.org
+- [Clang Musl Linux From Scratch](https://github.com/dslm4515/CMLFS)
 
-# Motivos [WIP]
-- Porque sim
-- CMLFS não funciona atualmente
-- Aprender mais sobre linux
+- [Chimera Linux](https://chimera-linux.org)
 
-# FAQ [WIP]
-- Blá blá blá
-  - ok.
-
-# Avisos
-- Você é livre para fazer sua própria versão do guia, pois desde o começo desse projeto minha ideia era apenas documentar meus passos na criação de um linux com clang e musl, ao invés de gcc e glibc.
-- Esse repositório não está morto. Estou muito ocupado com minha carreira escolar, mas aos poucos irei trabalhar no projeto.
-
-
-
-
-
-
-
-
-
-
+<p align="center">
+  <a href="capítulos/índice.md">→Comece Aqui←</a>
+</p>

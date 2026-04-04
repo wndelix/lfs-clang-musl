@@ -48,7 +48,7 @@ set +h
 umask 022
 ROOTFS=/mnt
 LC_ALL=POSIX
-SYSTARGET=## Insira o identificador aqui(Ex.: x86_64-pc-linux-musl)
+SYSTARGET=x86_64-pc-linux-musl
 PATH=/usr/bin
 if [ ! -L /bin ]; then PATH=/bin:$PATH; fi
 PATH=$ROOTFS/tools/bin:$PATH

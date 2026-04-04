@@ -2,14 +2,8 @@
 
 set -euo pipefail
 
-# ==============================================================================
-# imgctl — Gerenciador de imagens qcow2 para o LinuxDoZero
-# Uso: imgctl <build|mount|umount|status> [opções]
-# ==============================================================================
-
 VERSION="1.0.0"
 
-# Home do usuário real — funciona mesmo sob sudo
 if [[ -n "${SUDO_USER:-}" ]]; then
     REAL_HOME=$(getent passwd "$SUDO_USER" | cut -d: -f6)
 else
@@ -21,7 +15,7 @@ fi
 # ------------------------------------------------------------------------------
 IMGDIR="${REAL_HOME}/linuxdozero"
 IMGFMT="qcow2"
-IMGNAME="linuxdozero"   # resultado: $IMGDIR/$IMGNAME.$IMGFMT
+IMGNAME="linuxdozero"
 IMGSIZE="12G"
 BOOTSIZE="1G"
 ROOTLABEL="Linux do Zero"

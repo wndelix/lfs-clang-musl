@@ -417,7 +417,7 @@ cmd_status() {
 usage() {
     cat <<EOF
 
-${BOLD}imgctl${RESET} v${VERSION} — Gerenciador de imagens qcow2
+${BOLD}imgctl${RESET} — Gerenciador de imagens qcow2
 
 ${BOLD}Uso:${RESET}
   imgctl <subcomando> [opções]

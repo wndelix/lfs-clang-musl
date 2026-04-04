@@ -46,7 +46,7 @@ Essa nova instância é um shell não-login, ou seja, não lê arquivos como `/e
 cat > ~/.bashrc << "EOF"
 set +h
 umask 022
-ROOTFS=/mnt
+ROOTFS=/mnt/linuxdozero
 LC_ALL=POSIX
 SYSTARGET=x86_64-pc-linux-musl
 PATH=/usr/bin
